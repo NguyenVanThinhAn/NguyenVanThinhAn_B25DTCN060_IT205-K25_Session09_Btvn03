@@ -1,4 +1,3 @@
-# Khởi tạo danh sách đơn hàng ban đầu
 order_list = ["GE001", "GE002", "GE003"]
 
 while True:
